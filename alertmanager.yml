@@ -1,0 +1,12 @@
+route:
+  receiver: telegram
+  group_wait: 10s
+  group_interval: 10s
+  repeat_interval: 1m
+
+receivers:
+- name: telegram
+  telegram_configs:
+  - bot_token: "8717260100:AAGdP5dE69-TfUNOeF3ZiH0xLhJ33-Ap8oM"
+    chat_id: 116786985
+    message: " ALERT: {{ .CommonAnnotations.summary }}"

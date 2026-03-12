@@ -1,0 +1,11 @@
+groups:
+- name: node_alerts
+  rules:
+
+  - alert: NodeDown
+    expr: up == 0
+    for: 15s
+    labels:
+      severity: critical
+    annotations:
+      summary: "Node is down"
